@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Inscripción al Curso</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h1>Formulario de Inscripción</h1>
+
+  <label>Nombre y Apellido:</label>
+  <input type="text" id="nombre" placeholder="Tu nombre completo">
+  <p id="msg-nombre"></p>
+
+  <br>
+
+  <label>DNI(solo números):</label>
+  <input type="text" id="dni" placeholder="12345678">
+  <p id="msg-dni"></p>
+
+  <br>
+
+  <label>Fecha de Nacimiento:</label>
+  <input type="date" id="fecha">
+  <p id="msg-fecha"></p>
+
+  <br>
+
+  <button onclick="enviarFormulario()">Enviar</button>
+  <button id="btn-preguntas" onclick="preguntasProgresivas()" style="display:none">Preguntas</button>
+
+  <p id="msg-exito"></p>
+  <div id="respuestas"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

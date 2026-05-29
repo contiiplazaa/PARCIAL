@@ -1,0 +1,33 @@
+body {
+  font-family: 'Times New Roman', Times, serif;
+  padding: 20px;
+}
+
+h1 {
+  color: #333;
+}
+
+label {
+  font-weight: bold;
+}
+
+input {
+  font-family: 'Times New Roman', Times, serif;
+  padding: 4px;
+  margin-left: 5px;
+}
+
+button {
+  padding: 6px 14px;
+  margin-right: 6px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.error { color: red; }
+.exito { color: green; }
+
+#respuestas {
+  margin-top: 14px;
+  font-size: 14px;
+  display: none;
+}
